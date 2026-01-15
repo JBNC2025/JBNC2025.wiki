@@ -2,4 +2,4 @@
 title: Home
 ---
 
-# Welcome to the JBNC2025 wiki!
+# Welcome to the JBNC2025 Wiki!
