@@ -1,1 +1,5 @@
-Welcome to the JBNC2025 wiki!
+---
+title: Home
+---
+
+# Welcome to the JBNC2025 wiki!
